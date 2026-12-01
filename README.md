@@ -6,7 +6,7 @@ Drop any audio sample (or record directly from your mic/sidechain), auto-slice i
 
 ## Features
 
-- **Audio Source & Slicing:** Drag-and-drop WAV / AIFF / MP3 / FLAC / OGG / M4A / CAF, built-in demo kit, live mic/sidechain recording (up to 10s), transient auto-slicer, and expandable manual slice editor (up to 32 slices).
+- **Audio Source & Slicing:** Drag-and-drop WAV / AIFF / MP3 / FLAC / OGG / M4A / CAF *(note: encrypted Ableton Factory Pack `.aif` files must be consolidated in Live with `Cmd+J` first or recorded via `REC`)*, built-in demo kit, live mic/sidechain recording (up to 10s), transient auto-slicer, and expandable manual slice editor (up to 32 slices).
 - **4-Lane Step Sequencer & Macros:** Interactive 4×16 grid with DAW transport sync (`1/2x`, `1x`, `2x`), genre presets, one-click randomization, and real-time macros (*Density*, *Syncopation*, *Symmetry*, *Swing*, *SoundVar*).
 - **Per-Lane Mixer & Groove Tools:** Slice selection, Pitch, Decay, Filter, Pan, Level, Reverse, Mute/Solo per lane, plus a built-in Kick synth, sidechain Ducker, and drag-and-drop MIDI export.
 - **Built-in 1-Click Updates:** Checks for new releases automatically (at most once every 24 hours), verifies installer SHA-256 checksums, and launches the installer directly from the plugin header.
