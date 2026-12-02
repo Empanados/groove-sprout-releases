@@ -48,3 +48,28 @@ Installed locations:
 - **VST3:** `C:\Program Files\Common Files\VST3\Groove Sprout.vst3`
 - **CLAP:** `C:\Program Files\Common Files\CLAP\Groove Sprout.clap`
 - **Standalone:** `C:\Program Files\Groove Sprout\Groove Sprout.exe`
+
+---
+
+## Uninstalling
+
+### macOS
+Delete the installed plugin bundles and app (or run the Terminal command below):
+- `/Library/Audio/Plug-Ins/VST3/Groove Sprout.vst3`
+- `/Library/Audio/Plug-Ins/Components/Groove Sprout.component`
+- `/Library/Audio/Plug-Ins/CLAP/Groove Sprout.clap`
+- `/Applications/Groove Sprout.app`
+
+```bash
+sudo rm -rf "/Library/Audio/Plug-Ins/VST3/Groove Sprout.vst3" \
+  "/Library/Audio/Plug-Ins/Components/Groove Sprout.component" \
+  "/Library/Audio/Plug-Ins/CLAP/Groove Sprout.clap" \
+  "/Applications/Groove Sprout.app"
+```
+
+*(Optional: to also remove cached license and update state, delete `~/Library/Application Support/Groove Sprout/`.)*
+
+### Windows
+Open **Settings → Apps → Installed apps**, find **Groove Sprout**, and click **Uninstall**.
+
+*(Optional: to also remove cached license and update state, delete `%APPDATA%\Groove Sprout\`.)*
